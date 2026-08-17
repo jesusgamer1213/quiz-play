@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer": 3
+  },
+  {
+    "question": "Which language is this game written in?",
+    "options": ["Java", "Python", "C++", "Ruby"],
+    "answer": 2
+  },
+  {
+    "question": "What does CPU stand for?",
+    "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Central Processor Utility"],
+    "answer": 2
+  },
+  {
+    "question": "How many continents are there on Earth?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 3
+  },
+  {
+    "question": "What is 9 x 9?",
+    "options": ["81", "72", "99", "90"],
+    "answer": 1
+  }
+]
