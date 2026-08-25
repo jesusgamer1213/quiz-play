@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer": 3
+  },
+  {
+    "question": "Which language is this quiz game written in?",
+    "options": ["JavaScript", "Python", "Go", "Rust"],
+    "answer": 2
+  },
+  {
+    "question": "What does JSON stand for?",
+    "options": [
+      "JavaScript Object Notation",
+      "Java Standard Object Notation",
+      "Joined Syntax Object Network",
+      "JavaScript Ordered Node"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "2 + 2 * 2 = ?",
+    "options": ["8", "6", "4", "10"],
+    "answer": 2
+  },
+  {
+    "question": "Which of these is a version control system?",
+    "options": ["Docker", "Git", "Kubernetes", "Redis"],
+    "answer": 2
+  }
+]
